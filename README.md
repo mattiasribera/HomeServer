@@ -85,3 +85,7 @@ Proyecto personal experimental, en desarrollo. No es asesoramiento de apuestas.
 - Los endpoints del API no tienen autenticación; el sistema está pensado para una red privada.
 - CORS y `docker-compose.yml` contienen direcciones IP fijas de la red privada del autor.
 - Las migraciones se aplican manualmente con `dotnet ef database update`.
+
+## Licencia
+
+Código bajo licencia MIT: ver [`LICENSE`](./LICENSE).
